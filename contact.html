@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Bias Log on Women - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main id="connect">
+        <h1>Log Your Experience & Connect</h1>
+
+        <p>Use the form below to anonymously log an experience of gender bias. This data is critical for tracking patterns and advocating for systemic change. We do not collect personal identifying information in the log.</p>
+
+        <div class="form-container">
+            <form action="/submit-bias-log" method="post">
+                
+                <label for="bias_type">Type of Bias Experienced:</label>
+                <select id="bias_type" name="bias_type" required>
+                    <option value="">-- Select a Bias Type --</option>
+                    <option value="microaggression">Microaggression</option>
+                    <option value="performance">Performance/Attribution Bias</option>
+                    <option value="maternal">Maternal/Parenting Bias</option>
+                    <option value="liking">Liking/Personality Bias</option>
+                    <option value="other">Other/Unsure</option>
+                </select>
+
+                <label for="description">Describe the Situation (Be factual and detailed, max 500 characters):</label>
+                <textarea id="description" name="description" rows="8" maxlength="500" required></textarea>
+
+                <label>Was the situation addressed or resolved?</label>
+                <div class="radio-group">
+                    <input type="radio" id="resolved" name="resolution" value="yes">
+                    <label for="resolved">Yes, Successfully</label>
+
+                    <input type="radio" id="no" name="resolution" value="no">
+                    <label for="no">No, Not Resolved</label>
+                    
+                    <input type="radio" id="ongoing" name="resolution" value="ongoing" required>
+                    <label for="ongoing">It is Ongoing/I took no action</label>
+                </div>
+                <br>
+
+                <button type="submit">Submit Anonymous Log</button>
+            </form>
+        </div>
+
+        <div class="contact-info">
+            <h2>Partnerships and Inquiries</h2>
+            <p>For partnership opportunities, media inquiries, or general questions:</p>
+            <p>
+                <strong>Email:</strong> <a href="nakiiryaevelyneruth@gmail.com">nakiiryaevelyneruth@gmail.com</a>
+                <br>
+                <strong>Call our Advocacy Hotline:</strong> <a href="tel:+256 773550584">+256 773550584</a>
+            </p>
+
+            <h3>Connect with the Movement</h3>
+            <p>
+                <a href="https://linkedin.com/company/TheBiasLogWomen" target="_blank" class="social-link">LinkedIn</a> |
+                <a href="https://twitter.com/BiasLogWomen" target="_blank" class="social-link">X/Twitter</a> |
+                <a href="https://instagram.com/BiasLogWomen" target="_blank" class="social-link">Instagram</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 The Bias Log on Women Project. Advocating for Equity.</p>
+    </footer>
+
+</body>
+</html>
